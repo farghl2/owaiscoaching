@@ -30,9 +30,9 @@ export function ProgramFeaturesSection() {
         {PROGRAM_FEATURES_MOCK.map((feature) => {
           const Icon = iconMap[feature.iconName];
           return (
-            <MotionStaggerItem key={feature.id}>
+            <MotionStaggerItem key={feature.id} className="h-full">
               <div 
-                className="group flex flex-col items-center sm:items-start text-center sm:text-start bg-linear-to-b from-black to-[#0a0a0a] p-6 lg:p-8 rounded-3xl border border-white/5 hover:border-gym-red/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(220,38,38,0.15)] hover:-translate-y-1"
+                className="group flex h-full flex-col items-center sm:items-start text-center sm:text-start bg-linear-to-b from-black to-[#0a0a0a] p-6 lg:p-8 rounded-3xl border border-white/5 hover:border-gym-red/50 transition-all duration-300 hover:shadow-[0_0_30px_rgba(220,38,38,0.15)] hover:-translate-y-1"
               >
                 
                 <div className="bg-[#111] p-4 rounded-2xl border border-white/10 group-hover:border-gym-red/30 transition-colors mb-6 group-hover:scale-110 duration-500">

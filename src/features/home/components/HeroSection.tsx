@@ -19,7 +19,7 @@ export function HeroSection() {
         className="absolute inset-0 z-0 ltr:bg-left rtl:bg-right"
       >
         <Image
-          src="/hero-bg.jpg"
+          src="/hero-bg.png"
           alt="Gym Coaching Hero"
           fill
           priority

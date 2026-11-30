@@ -28,26 +28,24 @@ export function ReviewsSection() {
         </div>
       </MotionDiv>
 
-      <MotionDiv className="relative w-full max-w-5xl mx-auto group">
+      <MotionDiv className="relative w-full group">
           <button 
             onClick={() => scroll('left')}
             className="absolute z-10 flex items-center justify-center left-2 sm:-left-5 top-1/2 -translate-y-1/2 bg-black border border-white/20 text-white hover:bg-gym-red hover:border-gym-red transition-all size-10 sm:size-12 rounded-full shadow-xl"
           >
-            <ChevronLeft className="w-5 sm:w-6 h-5 sm:h-6 ltr:block rtl:hidden" />
-            <ChevronRight className="w-5 sm:w-6 h-5 sm:h-6 hidden rtl:block" />
+            <ChevronLeft className="w-5 sm:w-6 h-5 sm:h-6" />
           </button>
           
           <button 
             onClick={() => scroll('right')}
             className="absolute z-10 flex items-center justify-center right-2 sm:-right-5 top-1/2 -translate-y-1/2 bg-black border border-white/20 text-white hover:bg-gym-red hover:border-gym-red transition-all size-10 sm:size-12 rounded-full shadow-xl"
           >
-            <ChevronRight className="w-5 sm:w-6 h-5 sm:h-6 ltr:block rtl:hidden" />
-            <ChevronLeft className="w-5 sm:w-6 h-5 sm:h-6 hidden rtl:block" />
+            <ChevronRight className="w-5 sm:w-6 h-5 sm:h-6" />
           </button>
 
           <div 
             ref={scrollRef}
-            className="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-8 pt-4 px-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden w-full"
+            className="flex overflow-x-auto snap-x snap-mandatory gap-6 pb-8 pt-4 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden w-full"
           >
             {REVIEWS_MOCK.map((review) => (
               <div 

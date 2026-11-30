@@ -33,7 +33,7 @@ export function ReadyProgramsSection() {
       </MotionDiv>
 
       {/* PRICING CARDS */}
-      <MotionStagger className="flex justify-center items-start mt-6 w-full">
+      <MotionStagger className="flex justify-center items-stretch mt-6 w-full">
         {READY_PROGRAMS_MOCK.map((plan) => {
           
           const isPopular = plan.isPopular;
@@ -41,7 +41,7 @@ export function ReadyProgramsSection() {
           const currentOption = plan.pricingOptions[selectedIndex];
 
           return (
-            <MotionStaggerItem key={plan.id} className="w-full max-w-md">
+            <MotionStaggerItem key={plan.id} className="w-full flex">
               <motion.div 
                 whileHover={{ 
                   y: isPopular ? -12 : -8, 

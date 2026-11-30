@@ -33,7 +33,7 @@ export function PricingSection() {
       </MotionDiv>
 
       {/* PRICING CARDS */}
-      <MotionStagger className="flex flex-col md:flex-row flex-wrap justify-center gap-6 mt-6 items-stretch">
+      <MotionStagger className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6 items-stretch">
         {PLANS_MOCK.map((plan) => {
 
           const isPopular = plan.isPopular;
@@ -41,7 +41,7 @@ export function PricingSection() {
           const currentOption = plan.pricingOptions[selectedIndex];
 
           return (
-            <MotionStaggerItem key={plan.id} className="w-full md:max-w-sm">
+            <MotionStaggerItem key={plan.id} className="w-full flex">
               <motion.div
                 whileHover={{
                   y: isPopular ? -12 : -8,
@@ -51,9 +51,9 @@ export function PricingSection() {
                 }}
                 transition={{ type: 'spring', stiffness: 300, damping: 20 }}
                 className={cn(
-                  "relative flex flex-col p-6 rounded-3xl border",
+                  "relative flex flex-col w-full h-full p-6 rounded-3xl border",
                   isPopular
-                    ? "bg-gym-red/5 border-gym-red shadow-[0_0_40px_rgba(220,38,38,0.15)] md:-translate-y-4 md:mb-4 lg:p-10"
+                    ? "bg-gym-red/5 border-gym-red shadow-[0_0_40px_rgba(220,38,38,0.15)] md:-translate-y-4 lg:p-10"
                     : "bg-[#0a0a0a] border-white/10"
                 )}
               >

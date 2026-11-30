@@ -184,9 +184,9 @@ export const PLANS_MOCK: Plan[] = [
     tierKey: 'home.pricing.training.title',
     isPopular: true,
     pricingOptions: [
-      { durationKey: 'home.pricing.durations.3_months', price: '750', originalPrice: '1500', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.pricing.durations.6_months', price: '1250', originalPrice: '2700', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.pricing.durations.yearly', price: '2000', originalPrice: '4500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.pricing.durations.3_months', price: '1000', originalPrice: '1500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.pricing.durations.6_months', price: '1700', originalPrice: '2500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.pricing.durations.yearly', price: '2500', originalPrice: '4000', billingKey: 'home.pricing.billing.egp' },
     ],
     featureKeys: [
       'home.pricing.training.features.f1',
@@ -221,11 +221,11 @@ export const READY_PROGRAMS_MOCK: Plan[] = [
     tierKey: 'home.ready_programs.title',
     isPopular: false,
     pricingOptions: [
-      { durationKey: 'home.ready_programs.plans.arnold_5_days', price: '200', originalPrice: '350', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.ready_programs.plans.upper_lower_4_days', price: '200', originalPrice: '350', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.ready_programs.plans.ppl_6_days', price: '200', originalPrice: '350', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.ready_programs.plans.full_body_3_days', price: '200', originalPrice: '350', billingKey: 'home.pricing.billing.egp' },
-      { durationKey: 'home.ready_programs.plans.arnold_upper_lower_5_days', price: '200', originalPrice: '350', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.ready_programs.plans.arnold_5_days', price: '350', originalPrice: '500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.ready_programs.plans.upper_lower_4_days', price: '350', originalPrice: '500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.ready_programs.plans.ppl_6_days', price: '350', originalPrice: '500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.ready_programs.plans.full_body_3_days', price: '350', originalPrice: '500', billingKey: 'home.pricing.billing.egp' },
+      { durationKey: 'home.ready_programs.plans.arnold_upper_lower_5_days', price: '350', originalPrice: '500', billingKey: 'home.pricing.billing.egp' },
     ],
     featureKeys: [
       'home.ready_programs.features.f1',
@@ -272,7 +272,7 @@ export const COACH_PROFILE_MOCK: CoachProfile = {
   nameKey: 'home.coach.name',
   titleKey: 'home.coach.title',
   bioKey: 'home.coach.bio',
-  photo: '/about-couach.jpg',
+  photo: '/about-couach.png',
   signature: '',
 };
 
