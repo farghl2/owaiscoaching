@@ -9,14 +9,14 @@ export function HeroSection() {
   const t = useTranslations();
 
   return (
-    <section id="hero" className="relative w-full h-[90vh] min-h-[600px] flex items-center overflow-hidden bg-black">
+    <section id="hero" dir="ltr" className="relative w-full h-[90vh] min-h-[600px] flex items-center overflow-hidden bg-black">
 
       {/* BACKGROUND IMAGE & OVERLAYS */}
       <motion.div
         initial={{ scale: 1.1, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 1.2, ease: 'easeOut' }}
-        className="absolute inset-0 z-0 ltr:bg-left rtl:bg-right"
+        className="absolute inset-0 z-0 bg-left"
       >
         <Image
           src="/hero-bg.png"
@@ -24,11 +24,11 @@ export function HeroSection() {
           fill
           priority
           quality={100}
-          className="object-cover md:object-contain object-top sm:object-center rtl:-scale-x-100 opacity-90"
+          className="object-cover md:object-contain object-top sm:object-center opacity-90"
         />
-        {/* Gradients adapt to text direction */}
-        <div className="absolute inset-0 bg-linear-to-r ltr:from-black/80 ltr:via-black/40 ltr:to-transparent rtl:from-transparent rtl:via-black/40 rtl:to-black/80 z-10" />
-        <div className="absolute inset-0 bg-linear-to-r ltr:from-red-950/40 ltr:via-transparent ltr:to-transparent rtl:from-transparent rtl:via-transparent rtl:to-red-950/40 z-10" />
+        {/* Gradients */}
+        <div className="absolute inset-0 bg-linear-to-r from-black/80 via-black/40 to-transparent z-10" />
+        <div className="absolute inset-0 bg-linear-to-r from-red-950/40 via-transparent to-transparent z-10" />
         {/* Bottom fade to black */}
         <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-t from-black/80 to-transparent z-10" />
       </motion.div>
