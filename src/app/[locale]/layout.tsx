@@ -20,42 +20,66 @@ export async function generateMetadata({
   const isArabic = locale === Languages.ARABIC;
 
   const title = isArabic
-    ? 'أويس كوتشينج | تدريب أونلاين وبرامج تغذية وتمرين مخصصة مع كابتن أحمد ياسر'
+    ? 'عويس كوتشينج | تدريب أونلاين وبرامج تغذية وتمرين مخصصة مع كابتن أحمد ياسر'
     : 'Owais Coaching | Online Personal Training & Custom Nutrition with Capt. Ahmed Yasser';
 
   const description = isArabic
-    ? 'ابدأ رحلة التغيير مع كابتن أحمد ياسر (أويس كوتشينج). برامج تدريب أونلاين مخصصة، أنظمة غذائية مرنة، متابعة يومية، وبرامج تمارين جاهزة لتحقيق أفضل نتائج بأمان.'
-    : 'Transform your physique and health with Capt. Ahmed Yasser (Owais Coaching). Personalized online coaching, flexible diet plans, daily 1-on-1 follow-up, and ready workout programs.';
+    ? 'ابدأ رحلة التغيير مع كابتن أحمد ياسر (عويس كوتشينج). برامج تدريب أونلاين مخصصة، أنظمة غذائية للتضخيم والتنشيف، استشارات مكملات جيم، متابعة يومية، وبرامج تمارين جاهزة لتحقيق أفضل نتائج بأمان.'
+    : 'Transform your physique and health with Capt. Ahmed Yasser (Owais Coaching). Personalized online coaching, bulking and cutting diet plans, gym supplement guidance, daily 1-on-1 follow-up, and ready workout programs.';
 
   return {
     metadataBase: new URL(SITE_URL),
     title: {
       default: title,
-      template: isArabic ? '%s | أويس كوتشينج' : '%s | Owais Coaching',
+      template: isArabic ? '%s | عويس كوتشينج' : '%s | Owais Coaching',
     },
     description,
     keywords: isArabic
       ? [
-          'أويس كوتشينج',
+          'عويس كوتشينج',
+          'كوتش عويس',
           'كابتن أحمد ياسر',
           'تدريب أونلاين',
           'كوتش أونلاين',
-          'نظام غذائي',
-          'برنامج تدريبي',
+          'مدرب شخصي أونلاين',
+          'مكملات جيم',
+          'مكملات غذائية للجيم',
+          'بروتين ومكملات',
+          'جدول تمارين جيم',
           'برامج تمارين جاهزة',
-          'تضخيم',
-          'تنشيف',
+          'جدول تمارين بوش بول ليج',
+          'جدول تمارين أبر لور',
+          'جدول تمارين أرنولد',
+          'نظام غذائي للتضخيم',
+          'نظام غذائي للتنشيف',
+          'تضخيم عضلات',
+          'تنشيف وحرق دهون',
+          'كمال أجسام',
           'فيتنس',
+          'تمارين مقاومة',
+          'تأهيل إصابات الملاعب',
+          'علاج طبيعي للرياضيين',
+          'زيادة الوزن',
+          'خسارة الوزن',
         ]
       : [
           'Owais Coaching',
           'Capt Ahmed Yasser',
           'online fitness coaching',
-          'custom workout plan',
+          'online personal trainer',
+          'gym supplements',
+          'gym workout plan',
+          'push pull legs program',
+          'upper lower split',
+          'Arnold split',
           'custom diet plan',
+          'bulking meal plan',
+          'cutting fat loss plan',
+          'bodybuilding coaching Egypt',
+          'injury rehabilitation training',
           'body transformation',
-          'personal trainer Egypt',
           'ready workout programs',
+          'strength and conditioning',
         ],
     authors: [{ name: 'Owais Coaching - Ahmed Yasser', url: SITE_URL }],
     creator: 'Owais Coaching',
@@ -81,7 +105,7 @@ export async function generateMetadata({
           url: '/hero-bg.png',
           width: 1200,
           height: 630,
-          alt: isArabic ? 'أويس كوتشينج - تدريب أونلاين' : 'Owais Coaching - Online Coaching',
+          alt: isArabic ? 'عويس كوتشينج - تدريب أونلاين' : 'Owais Coaching - Online Coaching',
         },
       ],
     },
@@ -139,7 +163,7 @@ export default async function LocaleLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
-    name: isArabic ? 'أويس كوتشينج - كابتن أحمد ياسر' : 'Owais Coaching - Capt. Ahmed Yasser',
+    name: isArabic ? 'عويس كوتشينج - كابتن أحمد ياسر' : 'Owais Coaching - Capt. Ahmed Yasser',
     url: `${SITE_URL}/${locale}`,
     logo: `${SITE_URL}/logooo.png`,
     image: `${SITE_URL}/hero-bg.png`,

@@ -77,7 +77,17 @@ export function Footer() {
         {/* Bottom Section: Copyright */}
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500 font-medium tracking-wide">
           <p>{t('home.footer.copyright', { year: currentYear })}</p>
-          
+          <p dir="ltr">
+            Created by{' '}
+            <a
+              href="https://www.farghl.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-300 hover:text-gym-red transition-colors underline underline-offset-4"
+            >
+              https://www.farghl.com/
+            </a>
+          </p>
         </div>
 
       </div>
